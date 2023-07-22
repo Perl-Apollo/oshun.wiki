@@ -4,7 +4,13 @@ You have questions? We have answers!
 
 ## What's Oshun about?
 
-Dynamic runtime data checks, such as `my INT $foo = 42;`. 
+Dynamic runtime data checks, such as `my INT $foo = 42;`.
+
+## Where did the name "Oshun" come from?
+
+Oshun is an orisha (deity) of the Nigerian Yoruba. She's a river deity, a fertility goddess. In stories, she's often depicted as protector, savior, or nurturer. In our context, Oshun will protect your data.
+
+The world is a large, beautiful place, so the name was chosen to show a hint of part of the world that many of us do not see.
 
 ## These are types. Why aren't you calling them types?
 
