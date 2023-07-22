@@ -12,6 +12,8 @@ Oshun is an orisha (deity) of the Nigerian Yoruba. She's a river deity, a fertil
 
 The world is a large, beautiful place, so the name was chosen to show a hint of part of the world that many of us do not see.
 
+[Read a bit more about her here](https://www.worldhistory.org/Oshun/).
+
 ## These are types. Why aren't you calling them types?
 
 As the poet Ovid said circa 20 CE (give or take 2K years):
