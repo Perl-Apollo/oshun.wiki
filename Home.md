@@ -1,6 +1,16 @@
 # Oshun
 
-Welcome to the oshun wiki! More information forthcoming.
+Welcome to the Oshun wiki! This is an attempt to bring dynamic runtime data checks ("checks", for short) to the Perl langauge.
+
+```perl
+my INT $count = 0;
+
+sub get_customer(UUID $customer_id) returns OBJ[My::Customer] {
+    ...
+}
+```
+
+The syntax is not yet set in stone.
 
 # Original Specification
 
