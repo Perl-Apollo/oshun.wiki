@@ -288,14 +288,16 @@ my $count :of(INT) = *STDOUT;    # Et cetera
 
 ## Applying a check to an array variable
 
-If a check is specified on an array, that check is applied to each element
-of the array, every time any element is modified in any way (assigned to,
+If a check is specified on an array, that check is applied to each new or modified 
+element of the array, every time any element is modified in any way (assigned to,
 concatenated to, incremented, deleted, _etc._) For example:
+
 ```perl
 my @scores  :of(NUM);       # Every element must be a number
 my @data    :of(DEF);       # Every element must be defined
 my @events  :of(OBJ);       # Every element must be a object
 ```
+
 Note that a built-in check on an array _never_ applies collectively to the entire array;
 it always applies individually to each element of the array.
 If you want to specify some condition to be verified across the entire array,
