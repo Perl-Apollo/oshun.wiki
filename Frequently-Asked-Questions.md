@@ -6,7 +6,7 @@ You have questions? We have answers!
 
 Dynamic runtime data checks, such as `my INT $foo = 42;`.
 
-User-suppported types such as `my EvenInt $foo = 3;` # error
+User-supported checks such as `my EvenInt $foo = 3;` # error
 
 The intent is to make it easier for developers to know that the _kinds_ of data they're expecting are actually the data they need. Want an arrayref of integers? `my ARRAY[INT] $aref = get_data(...);`.
 
