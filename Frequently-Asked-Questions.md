@@ -6,6 +6,15 @@ You have questions? We have answers!
 
 Dynamic runtime data checks, such as `my INT $foo = 42;`.
 
+User-suppported types such as `my EvenInt $foo = 3;` # error
+
+The intent is to make it easier for developers to know that the _kinds_ of data they're expecting are actually the data they need. Want an arrayref of integers? `my ARRAY[INT] $aref = get_data(...);`.
+
+Subgoals:
+
+1. Ability to downgrades checks from fatal to warnings (useful for production systems)
+2. Ability to completely disable those checks (useful for performance)
+
 ## Where did the name "Oshun" come from?
 
 Oshun is an orisha (deity) of the Nigerian Yoruba. She's a river deity, a fertility goddess. In stories, she's often depicted as protector, savior, or nurturer. In our context, Oshun will protect your data.
